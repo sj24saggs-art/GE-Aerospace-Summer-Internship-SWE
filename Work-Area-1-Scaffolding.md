@@ -50,5 +50,5 @@ The following diagram maps out how the structured instruction layers integrate w
 
 ## 📈 Engineering Outcomes and Impact
 * **Efficient Team Onboarding:** Lowered the learning curve for new developers by turning tribal project history into highly visible folder blueprints.
-* **Improved AI Code Accuracy:** Created a clean, machine-readable documentation layout that helps AI assistants understand context boundaries, designed to help AI assistants understand context boundaries.
+* **Improved AI Code Accuracy:** Created a clean, machine-readable documentation layout designed to help AI assistants understand context boundaries.
 * **Codebase Maintainability:** Kept folder-level guidance consistent by linking it back to the shared root guidance
