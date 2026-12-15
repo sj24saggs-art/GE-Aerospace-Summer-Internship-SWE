@@ -15,9 +15,9 @@ This project focused on designing and setting up a standardized, **SOP-based rep
 To turn repository organization from an ad-hoc task into a clean, repeatable workflow, the project setup was executed across five structured steps defined by the Standard Operating Procedure (SOP):
 
 ```text
-  [01. PLAN]          [02. BUILD]         [03. INDEX]       [04. INTEGRATE]      [05. SIGN-OFF]
-Define Scope &   ──→    Create     ──→   Add to Root   ──→   Document Cross-  ──rightarrow Review, Commit,
-   Approach        Instruction Files       Guidance         Folder Contracts     Push & Merge
+  [01. PLAN]          [02. BUILD]         [03. INDEX]       [04. INTEGRATE]        [05. SIGN-OFF]
+Define Scope &   ──→    Create     ──→    Add to Root   ──→  Document Cross   ──→   Review, Commit,
+   Approach        Instruction Files       Guidance         Folder Contracts        Push & Merge
 ```
 
 ### 🔹 Phase 01: Plan
@@ -49,6 +49,6 @@ The following diagram maps out how the structured instruction layers integrate w
 ---
 
 ## 📈 Engineering Outcomes and Impact
-* 🚀 **Efficient Team Onboarding:** Lowered the learning curve for new developers by turning tribal project history into highly visible folder blueprints.
-* 🤖 **Improved AI Code Accuracy:** Created a clean, machine-readable documentation layout that helps AI assistants understand context boundaries, leading to more reliable code suggestions.
-* 🧹 **Codebase Maintainability:** Eliminated structural clutter by linking individual folder layouts back to a single shared configuration standard.
+* **Efficient Team Onboarding:** Lowered the learning curve for new developers by turning tribal project history into highly visible folder blueprints.
+* **Improved AI Code Accuracy:** Created a clean, machine-readable documentation layout that helps AI assistants understand context boundaries, designed to help AI assistants understand context boundaries.
+* **Codebase Maintainability:** Kept folder-level guidance consistent by linking it back to the shared root guidance
